@@ -1,0 +1,12 @@
+bin/
+obj/
+logs/
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.vcxproj.filters
+*.pdb
+*.ilk
